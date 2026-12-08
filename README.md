@@ -9,11 +9,7 @@ Perform Exploratory Data Analysis on the Superstore dataset and build an interac
 - `requirements.txt`    — Python dependencies  
 - `pic/1.png`–`pic/4.png` — Dashboard screenshots  
 
-## How to Run
-1. **Clone** the repo and navigate into it:  
-   ```bash
-   git clone https://github.com/<your-username>/superstore-sales-eda.git
-   cd superstore-sales-eda
+
 2. **Install** dependencies:
    ```bash
     pip install -r requirements.txt
